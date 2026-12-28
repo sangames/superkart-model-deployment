@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+# Not published until its licence is confirmed
+data/*.csv

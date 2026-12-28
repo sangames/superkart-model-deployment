@@ -1,0 +1,7 @@
+{
+  "test_rows": 1753,
+  "r2": 0.9305,
+  "mean_absolute_error": 106.1,
+  "root_mean_squared_error": 281.6,
+  "mean_absolute_error_of_always_guessing_the_average": 840.8
+}
